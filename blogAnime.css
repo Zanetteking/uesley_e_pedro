@@ -1,0 +1,270 @@
+/* Estilo geral */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  animation: bgFade 50s infinite;
+  font-family: Arial, sans-serif;
+}
+
+/* Animação */
+@keyframes bgFade {
+  0% {
+    background-image: url('goblin.gif');
+  }
+
+  25% {
+    background-image: url('sailor.gif');
+  }
+
+  50% {
+    background-image: url('naruto.gif');
+  }
+
+  75% {
+    background-image: url('yugi.gif');
+  }
+
+  100% {
+    background-image: url('tanjiro.gif');
+  }
+}
+
+/* Menu */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #111;
+  padding: 12px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  z-index: 10;
+  transition: background 0.3s ease;
+  flex-wrap: wrap;
+  /* ajuda em telas menores */
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 8px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+/* Pseudo-classes */
+nav a:hover {
+  background: #0072ff;
+  color: #fffacd;
+}
+
+nav a:focus {
+  outline: 2px solid #00ff7f;
+  background: #0033aa;
+}
+
+nav a:active {
+  background: #0055cc;
+  transform: scale(0.95);
+}
+
+nav a:visited {
+  color: #ffffff;
+}
+
+/* Conteúdo */
+.page {
+  min-height: 100vh;
+  padding-top: 90px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Títulos e textos */
+h1 {
+  font-family: Arial, sans-serif;
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+p {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: white;
+}
+
+/* Seção de introdução */
+.intro {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 80px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.intro h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.intro p {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+}
+a{
+  font-family: Arial, sans-serif;
+}
+h3{
+  font-family: Arial, sans-serif;
+}
+/* Lista de animes */
+.anime-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 0 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Cartões de animes */
+.anime-card {
+  background-color: #fff;
+  color: #222;
+  border-radius: 12px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.anime-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.anime-card h2 {
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.anime-card p {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Lista de reviews */
+.review-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.review-card {
+  background-color: #fff;
+  color: #222;
+  border-radius: 12px;
+  padding: 25px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.review-card h3 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.review-card p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.stars {
+  color: #FFD700;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+/* ----------- RESPONSIVIDADE ----------- */
+
+
+@media (max-width: 900px) {
+  .intro {
+    max-width: 90%;
+    padding: 30px 15px;
+  }
+
+  .anime-card,
+  .review-card {
+    width: 45%;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 8px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  .intro {
+    margin: 60px 10px;
+    padding: 25px 10px;
+  }
+
+  .anime-card,
+  .review-card {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .anime-list,
+  .review-list {
+    padding: 20px 10px;
+    gap: 15px;
+  }
+
+  .stars {
+    font-size: 18px;
+  }
+}
